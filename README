@@ -1,0 +1,11 @@
+# RAEE Track – Pruebas de aceptación (Gherkin)
+
+Versión final de los archivos `.feature` del proyecto RAEE Track (Ingeniería de Requisitos, 1ASI0786), escritos en Gherkin en español (`# language: es`) e incluyendo data tables (tablas `Ejemplos` y tablas dentro de los pasos).
+
+| Carpeta | Contenido |
+|---|---|
+| `EP02_Clasificación` | Épica EP02 – Clasificación inteligente y puntos limpios geolocalizados (HU01 a HU03). |
+| `EP03_Trazabilidad` | Épica EP03 – Registro y trazabilidad de RAEE mediante QR (HU04 a HU10). |
+| `NO_Funcionales` | Historias no funcionales: HUN02 (protección de datos), HUN03 (tiempo de respuesta), HUN05 (disponibilidad) y HUN07 (integridad del historial). |
+
+Total: 14 archivos `.feature` y 37 escenarios.
