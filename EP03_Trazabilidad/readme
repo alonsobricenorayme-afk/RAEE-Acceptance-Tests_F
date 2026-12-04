@@ -1,0 +1,13 @@
+# EP03_Trazabilidad
+
+Épica EP03 – Registro y trazabilidad de RAEE mediante QR (HU04 a HU10).
+
+Archivos Gherkin (`.feature`, en español) con data tables:
+
+- `HU04_generar_codigo_qr_unico.feature`
+- `HU05_consultar_estado_de_la_entrega.feature`
+- `HU06_registrar_recepcion_en_centro_de_acopio.feature`
+- `HU07_avanzar_etapa_de_la_cadena_de_custodia.feature`
+- `HU08_crear_lote_de_equipos.feature`
+- `HU09_generar_qr_de_lote.feature`
+- `HU10_notificar_cambios_de_estado.feature`
