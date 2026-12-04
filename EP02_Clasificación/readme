@@ -1,0 +1,9 @@
+# EP02_Clasificación
+
+Épica EP02 – Clasificación inteligente y puntos limpios geolocalizados (HU01 a HU03).
+
+Archivos Gherkin (`.feature`, en español) con data tables:
+
+- `HU01_identificar_aparato_por_fotografia.feature`
+- `HU02_consultar_peligrosidad_y_recomendaciones.feature`
+- `HU03_corregir_categoria_manualmente.feature`
