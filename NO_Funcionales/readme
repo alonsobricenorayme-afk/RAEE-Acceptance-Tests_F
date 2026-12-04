@@ -1,0 +1,10 @@
+# NO_Funcionales
+
+Historias no funcionales: HUN02 (protección de datos), HUN03 (tiempo de respuesta), HUN05 (disponibilidad) y HUN07 (integridad del historial).
+
+Archivos Gherkin (`.feature`, en español) con data tables:
+
+- `HUN02_proteccion_de_datos_personales.feature`
+- `HUN03_tiempo_de_respuesta_de_la_clasificacion.feature`
+- `HUN05_disponibilidad_de_la_plataforma.feature`
+- `HUN07_integridad_del_historial_de_entregas.feature`
